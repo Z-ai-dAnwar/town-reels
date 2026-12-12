@@ -16,7 +16,7 @@ brew install node ffmpeg uv
 git clone https://github.com/Z-ai-dAnwar/town-reels ~/.claude/skills/town-reels
 ```
 ```bash
-uv venv ~/reels/.venv
+uv venv --python 3.12 ~/reels/.venv
 ```
 ```bash
 uv pip install --python ~/reels/.venv/bin/python faster-whisper numpy scipy soundfile
