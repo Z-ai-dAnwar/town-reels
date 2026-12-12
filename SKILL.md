@@ -52,6 +52,8 @@ $PY $SK/scripts/words.py story/voice/take.mp3 story/voice/words_raw.json --promp
 $PY $SK/scripts/voice_edit.py story/voice/take.mp3
 $PY $SK/scripts/words.py --prompt "<names and odd words>"
 ```
+Meme clips: if the script has a "Miguel!" or "Bomboclat!" line, swap it in now (`clips/README.md`).
+
 `words.py` must end with `miss 0` and `approx 0`. Use `--pause "..."` if the punchline is not "Except me".
 
 ### 4. Chant beats and reel length

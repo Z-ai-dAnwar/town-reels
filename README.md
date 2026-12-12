@@ -37,13 +37,29 @@ That command is for zsh, the macOS default. Do not paste the key into a chat wit
 
 The script uses the model `s3-pro-free`, which Fish lists at $0 under fair-use limits. If you get an error 402 ("no API credit") you are on a paid model. Current terms: https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits
 
+## Huss chant and music
+For the recorded "huss huss huss" and the "Numbers" track, run:
+
+```bash
+bash ~/.claude/skills/town-reels/scripts/get_audio.sh
+```
+
+It downloads them from [the upstream project](https://github.com/playlikemen/roblox-reels-skill) onto your machine. They are not part of this repo and come with no license, so that's on you to check. The recorded chants have some of "Numbers" underneath, so they sound best with that track.
+
+The other music option is "TIKI TIKI" by QMIIR (the original, not the slowed one). It is not included: use your own copy with `MUSIC=path/to/tiki.m4a bash $SK/scripts/mix.sh`.
+
+You can also skip both music files and add either song from Instagram's music library when you post.
+
+## Meme clips
+`clips/` has "Miguel!" and "Bomboclat!" (ElevenLabs, non-commercial, credit required). See `clips/README.md`.
+
 ## Make a reel
 Open Claude Code and say: "use the town-reels skill to make a reel about ..."
 
 Claude writes the script, you approve it, then it makes the voice, builds the scenes, renders and checks them. Listen to the result yourself; Claude cannot hear it.
 
 ## Audio and rights
-- No music or recorded clips are included. Add your own in `assets/` (see `assets/README.md`).
+- No music or chant recordings are in this repo (see "Huss chant and music"). The two clips in `clips/` are non-commercial.
 - The suggested voices are community voices that are probably clones of a real narrator. Keep them to personal reels; for a business or ad account pick a voice with clear commercial rights.
 - Remotion has its own license; companies above a certain size need a paid one: https://remotion.dev/license
 
