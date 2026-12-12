@@ -60,7 +60,7 @@ Meme clips: if the script has a "Miguel!" or "Bomboclat!" line, swap it in now (
 ```bash
 $PY $SK/scripts/clip_huss.py --set-frames
 ```
-Writes `story/voice/voice_cliphuss.wav`, `huss_beats.json`, and the frame count in `reel.json`. If `assets/huss-single.wav` exists it replaces the narrator's chant (see `assets/README.md`).
+Writes `story/voice/voice_cliphuss.wav`, `huss_beats.json`, and the frame count in `reel.json`. If `assets/huss-single.wav` exists it replaces the narrator's chant (see `assets/README.md`). If it is missing, ask the user whether to run `bash $SK/scripts/get_audio.sh` to fetch the recorded chants.
 
 ### 5. Scenes
 Read: `references/shot-rules.md`, the reel's `story/visual-beats.md` and `src/hat/` files, and in `$SK/references/source/roblox-in-this-town/references/`: `camera_and_shots.md`, `directing.md`, `characters_and_faces.md`, `world_and_light.md`, `animation_and_effects.md`.
